@@ -166,7 +166,7 @@
 
   // Génération du SVG de tracé (clin d'œil JustPhilRide)
   function buildRouteSvg(run, detailed = false) {
-    const strokeColor = run.type === "trail" ? "#FF6B42" : "#D4FF2A";
+    const strokeColor = run.type === "trail" ? "#FF6B42" : "#FC03B1";
     const [sx, sy] = run.startPoint;
     const [tx, ty] = run.turnPoint;
     const height = detailed ? 160 : 74;

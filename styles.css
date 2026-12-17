@@ -20,8 +20,8 @@
   --ink-dark-muted: #474e49;  /* ~8.1:1 sur --bg-light */
 
   /* Accents Fluo */
-  --volt: #d4ff2a;            /* ~16.3:1 avec --ink-dark ou sur --bg-dark */
-  --volt-hover: #c2eb1e;
+  --volt: #fc03b1;            /* 5.27:1 avec --ink-dark ou sur --bg-dark (WCAG AA) */
+  --volt-hover: #ff4ac8;      /* 6.44:1 avec --ink-dark (WCAG AA) */
   --coral: #ff6b42;           /* ~6.68:1 avec --ink-dark ou sur --bg-dark */
   --coral-ink-light: #9e2200; /* ~6.5:1 sur --bg-light / #ffffff */
 
@@ -462,7 +462,7 @@ a {
 .section-hero {
   padding: 3rem 0 4rem;
   background:
-    radial-gradient(circle at 88% 12%, rgba(212, 255, 42, 0.08), transparent 38%),
+    radial-gradient(circle at 88% 12%, rgba(252, 3, 177, 0.11), transparent 38%),
     radial-gradient(circle at 10% 70%, rgba(255, 107, 66, 0.07), transparent 35%),
     var(--bg-dark);
 }
@@ -553,7 +553,7 @@ a {
   inset: 0;
   border-radius: 50%;
   border: 1.5px dashed var(--border-dark);
-  background: radial-gradient(circle, rgba(212, 255, 42, 0.14) 0%, transparent 66%);
+  background: radial-gradient(circle, rgba(252, 3, 177, 0.16) 0%, transparent 66%);
   pointer-events: none;
 }
 
