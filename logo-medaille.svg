@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Logo rond Médaille Run Club Lille">
+  <defs>
+    <!-- Arc supérieur (sens horaire) -->
+    <path id="medaille-arc-top" d="M 39,120 A 81,81 0 1,1 201,120" />
+    <!-- Arc inférieur (sens anti-horaire pour lecture à l'endroit) -->
+    <path id="medaille-arc-bottom" d="M 29,120 A 91,91 0 1,0 211,120" />
+  </defs>
+
+  <!-- Disque principal -->
+  <circle cx="120" cy="120" r="116" fill="#0D100E" />
+  <!-- Anneau extérieur fluo -->
+  <circle cx="120" cy="120" r="109" fill="none" stroke="#D4FF2A" stroke-width="2.5" />
+  <!-- Piste graduée -->
+  <circle cx="120" cy="120" r="103" fill="none" stroke="#2F3832" stroke-width="2" stroke-dasharray="2 6" />
+
+  <!-- Séparateurs corail à 9h et 3h -->
+  <circle cx="33" cy="120" r="3.5" fill="#FF6B42" />
+  <circle cx="207" cy="120" r="3.5" fill="#FF6B42" />
+
+  <!-- Typographie circulaire -->
+  <text
+    fill="#F5F3EC"
+    font-family="'Bricolage Grotesque', 'Arial Black', system-ui, sans-serif"
+    font-size="14"
+    font-weight="800"
+    letter-spacing="3"
+  >
+    <textPath href="#medaille-arc-top" startOffset="50%" text-anchor="middle">
+      MÉDAILLE · RUN CLUB
+    </textPath>
+  </text>
+
+  <text
+    fill="#D4FF2A"
+    font-family="'Space Mono', ui-monospace, SFMono-Regular, monospace"
+    font-size="11"
+    font-weight="700"
+    letter-spacing="2.4"
+  >
+    <textPath href="#medaille-arc-bottom" startOffset="50%" text-anchor="middle">
+      LILLE · ROUTE &amp; TRAIL
+    </textPath>
+  </text>
+
+  <!-- Cœur de la médaille -->
+  <circle cx="120" cy="120" r="68" fill="#D4FF2A" />
+  <circle cx="120" cy="120" r="61" fill="none" stroke="#0D100E" stroke-width="2" />
+
+  <!-- Point corail (soleil / sommet) -->
+  <circle cx="120" cy="87" r="7.5" fill="#FF6B42" stroke="#0D100E" stroke-width="2.5" />
+
+  <!-- Monogramme "M" cinétique (cimes trail + ruban route) -->
+  <path
+    d="M 84 144 L 97 94 L 120 127 L 143 94 L 156 144"
+    fill="none"
+    stroke="#0D100E"
+    stroke-width="13.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Ligne de foulée / route -->
+  <path
+    d="M 88 159 Q 120 151 152 159"
+    fill="none"
+    stroke="#0D100E"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+</svg>

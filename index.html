@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="logo-medaille.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#accueil" class="brand" aria-label="Médaille - Run Club Lille, retour à l'accueil">
-        <span class="brand-mark" aria-hidden="true">M</span>
+        <img src="logo-medaille.svg" alt="" class="brand-logo" width="46" height="46" aria-hidden="true">
         <span class="brand-text">
           <span class="brand-name">Médaille</span>
           <span class="brand-sub">Run Club · Lille</span>
@@ -72,26 +73,28 @@
   </header>
 
   <main id="contenu-principal">
-    <!-- SECTION 1 : ACCUEIL -->
+    <!-- SECTION 1 : ACCUEIL (HERO BANNER) -->
     <section id="accueil" class="section-hero">
       <div class="container">
-        <div class="hero-top">
-          <div class="hero-meta">
-            <span class="pill pill-dark">
-              <span class="dot dot-volt" aria-hidden="true"></span>
-              Lille &amp; Monts des Flandres
-            </span>
-            <span class="pill pill-outline">Route · Trail · Tous niveaux</span>
-          </div>
+        <div class="hero-banner">
+          <div class="hero-copy">
+            <div class="hero-meta">
+              <span class="pill pill-dark">
+                <span class="dot dot-volt" aria-hidden="true"></span>
+                Lille &amp; Monts des Flandres
+              </span>
+              <span class="pill pill-outline">Route · Trail · Tous niveaux</span>
+            </div>
 
-          <h1 class="hero-title">
-            Courir ensemble,
-            <span class="hero-title-accent">sans podium.</span>
-          </h1>
+            <h1 class="hero-title">
+              Médaille
+              <span class="hero-title-accent">Run Club Lille.</span>
+            </h1>
 
-          <div class="hero-grid-intro">
+            <p class="hero-kicker">Courir ensemble, sans podium.</p>
+
             <p class="hero-lead">
-              <strong>Médaille</strong> est ton run club lillois pour retrouver le plaisir de courir en groupe.
+              Ton run club lillois pour retrouver le plaisir de courir en groupe.
               Des boucles urbaines accessibles en semaine, des sorties trail qui respirent le week-end,
               et toujours un café pour refaire le monde après l’effort.
             </p>
@@ -108,6 +111,17 @@
                 Coureur du dimanche ou habitué des sentiers : <strong>personne ne court seul</strong>.
               </p>
             </div>
+          </div>
+
+          <div class="hero-emblem">
+            <div class="hero-emblem-ring" aria-hidden="true"></div>
+            <img
+              src="logo-medaille.svg"
+              alt="Logo rond Médaille Run Club Lille — Route et Trail"
+              class="hero-logo"
+              width="280"
+              height="280"
+            >
           </div>
         </div>
       </div>
@@ -423,7 +437,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <span class="brand-mark" aria-hidden="true">M</span>
+          <img src="logo-medaille.svg" alt="" class="brand-logo brand-logo--lg" width="54" height="54" aria-hidden="true">
           <div>
             <strong>Médaille — Run Club Lille</strong>
             <p>Sorties collectives route &amp; trail · Pas besoin de podium pour prendre le départ.</p>

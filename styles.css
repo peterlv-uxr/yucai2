@@ -151,22 +151,21 @@ a {
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: var(--volt);
-  color: var(--ink-dark);
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.25rem;
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  flex-shrink: 0;
   transition: transform 0.3s var(--ease-out);
 }
 
-.brand:hover .brand-mark {
-  transform: rotate(-6deg) scale(1.05);
+.brand-logo--lg {
+  width: 54px;
+  height: 54px;
+}
+
+.brand:hover .brand-logo {
+  transform: rotate(-10deg) scale(1.06);
 }
 
 .brand-text {
@@ -468,6 +467,13 @@ a {
     var(--bg-dark);
 }
 
+.hero-banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
@@ -476,14 +482,14 @@ a {
 }
 
 .hero-title {
-  margin: 0 0 1.75rem;
+  margin: 0 0 0.85rem;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.75rem, 8.2vw, 6.25rem);
-  line-height: 0.96;
+  font-size: clamp(2.85rem, 7.6vw, 5.75rem);
+  line-height: 0.95;
   letter-spacing: -0.03em;
   color: var(--ink-light);
-  max-width: 14ch;
+  max-width: 12ch;
 }
 
 .hero-title-accent {
@@ -491,21 +497,29 @@ a {
   color: var(--volt);
 }
 
-.hero-grid-intro {
-  display: grid;
-  gap: 1.75rem;
-  margin-bottom: 0;
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  letter-spacing: 0.03em;
+  color: var(--ink-light-muted);
+}
+
+.hero-kicker::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background: var(--coral);
 }
 
 .hero-lead {
-  margin: 0;
-  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  margin: 0 0 1.75rem;
+  font-size: clamp(1.02rem, 1.4vw, 1.2rem);
   color: var(--ink-light-muted);
-  max-width: 54ch;
-}
-
-.hero-lead strong {
-  color: var(--ink-light);
+  max-width: 50ch;
 }
 
 .hero-cta-group {
@@ -524,6 +538,36 @@ a {
 
 .hero-reassurance strong {
   color: var(--volt);
+}
+
+.hero-emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  padding: 1.25rem;
+}
+
+.hero-emblem-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px dashed var(--border-dark);
+  background: radial-gradient(circle, rgba(212, 255, 42, 0.14) 0%, transparent 66%);
+  pointer-events: none;
+}
+
+.hero-logo {
+  position: relative;
+  width: clamp(190px, 32vw, 290px);
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  transition: transform 0.5s var(--ease-out);
+}
+
+.hero-emblem:hover .hero-logo {
+  transform: rotate(-6deg) scale(1.03);
 }
 
 .art-svg {
@@ -1342,9 +1386,13 @@ a {
     display: inline-flex;
   }
 
-  .hero-grid-intro {
-    grid-template-columns: 1.15fr 0.85fr;
-    align-items: end;
+  .hero-banner {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+  }
+
+  .hero-emblem {
+    justify-self: end;
   }
 
   .section-head {
