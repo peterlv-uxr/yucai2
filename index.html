@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Médaille — Run Club Lille · Sorties Route &amp; Trail</title>
+  <meta name="description" content="Médaille est le run club lillois chaleureux et sans chrono qui te propose des sorties route en ville le soir et des échappées trail le week-end.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Header & Menu simplifié animé -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Médaille - Run Club Lille, retour à l'accueil">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">
+          <span class="brand-name">Médaille</span>
+          <span class="brand-sub">Run Club · Lille</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link is-active">Accueil</a></li>
+          <li><a href="#calendrier" class="nav-link">Calendrier</a></li>
+          <li><a href="#a-propos" class="nav-link">À propos</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#calendrier" class="btn btn-fluo btn-sm">
+          <span>Rejoindre une sortie</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Navigation mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="#accueil" class="mobile-nav-link">Accueil</a></li>
+          <li><a href="#calendrier" class="mobile-nav-link">Calendrier</a></li>
+          <li><a href="#a-propos" class="mobile-nav-link">À propos</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+          <a href="#calendrier" class="btn btn-fluo btn-block mobile-cta">Voir les prochaines sorties</a>
+          <p class="mobile-note">Lille · Route le soir &amp; Trail le week-end</p>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- SECTION 1 : ACCUEIL -->
+    <section id="accueil" class="section-hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-meta">
+            <span class="pill pill-dark">
+              <span class="dot dot-volt" aria-hidden="true"></span>
+              Lille &amp; Monts des Flandres
+            </span>
+            <span class="pill pill-outline">Route · Trail · Tous niveaux</span>
+          </div>
+
+          <h1 class="hero-title">
+            Courir ensemble,
+            <span class="hero-title-accent">sans podium.</span>
+          </h1>
+
+          <div class="hero-grid-intro">
+            <p class="hero-lead">
+              <strong>Médaille</strong> est ton run club lillois pour retrouver le plaisir de courir en groupe.
+              Des boucles urbaines accessibles en semaine, des sorties trail qui respirent le week-end,
+              et toujours un café pour refaire le monde après l’effort.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#calendrier" class="btn btn-fluo btn-lg">
+                <span>Découvrir le calendrier</span>
+                <span aria-hidden="true">↘</span>
+              </a>
+              <a href="#a-propos" class="btn btn-ghost-dark btn-lg">
+                <span>L’esprit Médaille</span>
+              </a>
+              <p class="hero-reassurance">
+                Coureur du dimanche ou habitué des sentiers : <strong>personne ne court seul</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Galerie Lookbook d'ouverture (inspirée Quechua Lookbook SS25) -->
+        <div class="lookbook-showcase" aria-label="Galerie d'ambiance Médaille Run Club">
+          <div class="lookbook-header">
+            <span class="mono-label">LOOKBOOK SAISON 01 · LILLE ROUTE &amp; TRAIL</span>
+            <span class="mono-label">4 SORTIES / SEMAINE</span>
+          </div>
+
+          <div class="lookbook-grid">
+            <!-- Carte 1 : Grande carte verticale gauche -->
+            <article class="look-card look-card--tall" data-parallax="0.06">
+              <div class="look-art look-art--citadelle" aria-hidden="true">
+                <svg viewBox="0 0 400 520" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="400" height="520" fill="#141916"/>
+                  <circle cx="310" cy="105" r="56" fill="#D4FF2A"/>
+                  <path d="M-20 350 C 70 290, 140 385, 230 330 C 310 280, 360 325, 430 290 L 430 520 L -20 520 Z" fill="#1F2822"/>
+                  <path d="M-10 405 C 95 365, 175 435, 275 390 C 340 360, 385 385, 430 370" stroke="#D4FF2A" stroke-width="4" stroke-dasharray="10 8"/>
+                  <!-- Silhouette stylisée d'un peloton urbain -->
+                  <g transform="translate(88, 225)">
+                    <circle cx="48" cy="22" r="14" fill="#F5F3EC"/>
+                    <path d="M36 44 L62 42 L74 88 L56 92 L48 64 L32 96 L18 88 Z" fill="#F5F3EC"/>
+                    <path d="M62 48 L92 60" stroke="#D4FF2A" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M36 48 L12 64" stroke="#F5F3EC" stroke-width="7" stroke-linecap="round"/>
+                  </g>
+                  <g transform="translate(190, 240)">
+                    <circle cx="44" cy="20" r="12" fill="#D4FF2A"/>
+                    <path d="M32 39 L58 39 L68 82 L50 86 L44 60 L28 90 L14 82 Z" fill="#FF6B42"/>
+                  </g>
+                  <text x="28" y="48" fill="#B8C0B9" font-family="Space Mono, monospace" font-size="13">50°38'N · 03°02'E</text>
+                </svg>
+              </div>
+              <div class="look-overlay">
+                <span class="tag tag-volt">ROUTE · SOIR</span>
+                <h2 class="look-title">Citadelle &amp; Quais de la Deûle</h2>
+                <p class="look-meta">8 km · Allure Chill 6’15/km · Frontales bienvenues</p>
+              </div>
+            </article>
+
+            <!-- Carte 2 : Carte haute droite -->
+            <article class="look-card look-card--wide" data-parallax="-0.04">
+              <div class="look-art look-art--monts" aria-hidden="true">
+                <svg viewBox="0 0 560 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="560" height="320" fill="#1B211E"/>
+                  <path d="M0 240 L110 140 L205 195 L325 90 L445 170 L560 115 L560 320 L0 320 Z" fill="#27312B"/>
+                  <path d="M0 270 L140 205 L245 245 L380 155 L560 225 L560 320 L0 320 Z" fill="#111513"/>
+                  <path d="M40 265 Q 160 185, 250 220 T 495 160" stroke="#FF6B42" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="40" cy="265" r="7" fill="#D4FF2A"/>
+                  <circle cx="495" cy="160" r="9" fill="#FF6B42"/>
+                  <text x="28" y="42" fill="#F5F3EC" font-family="Space Mono, monospace" font-size="13">D+ 380M · MONTS DES FLANDRES</text>
+                </svg>
+              </div>
+              <div class="look-overlay">
+                <span class="tag tag-coral">TRAIL · WEEK-END</span>
+                <h2 class="look-title">Échappée au Mont des Cats</h2>
+                <p class="look-meta">15 km · Covoiturage depuis Lille-Flandres · Boue garantie</p>
+              </div>
+            </article>
+
+            <!-- Carte 3 : Carrée bas milieu -->
+            <article class="look-card look-card--square" data-parallax="0.03">
+              <div class="look-art look-art--paves" aria-hidden="true">
+                <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="320" height="320" fill="#D4FF2A"/>
+                  <rect x="24" y="24" width="272" height="272" rx="16" stroke="#0D100E" stroke-width="3"/>
+                  <!-- Motif pavés géométriques -->
+                  <g fill="#0D100E">
+                    <rect x="52" y="182" width="46" height="24" rx="4"/>
+                    <rect x="108" y="182" width="46" height="24" rx="4"/>
+                    <rect x="164" y="182" width="46" height="24" rx="4"/>
+                    <rect x="220" y="182" width="46" height="24" rx="4"/>
+                    <rect x="78" y="216" width="46" height="24" rx="4"/>
+                    <rect x="134" y="216" width="46" height="24" rx="4"/>
+                    <rect x="190" y="216" width="46" height="24" rx="4"/>
+                  </g>
+                  <path d="M56 132 C 110 75, 195 160, 260 90" stroke="#0D100E" stroke-width="6" stroke-linecap="round"/>
+                  <circle cx="260" cy="90" r="10" fill="#FF6B42" stroke="#0D100E" stroke-width="3"/>
+                  <text x="48" y="64" fill="#0D100E" font-family="Space Mono, monospace" font-weight="700" font-size="14">VIEUX-LILLE 6.5 KM</text>
+                </svg>
+              </div>
+              <div class="look-overlay look-overlay--light">
+                <span class="tag tag-dark">SOCIAL RUN</span>
+                <h2 class="look-title">Boucle Pavés &amp; Café</h2>
+                <p class="look-meta">Accessible débutants · Chaque mardi</p>
+              </div>
+            </article>
+
+            <!-- Carte 4 : Carrée bas droite -->
+            <article class="look-card look-card--square" data-parallax="-0.05">
+              <div class="look-art look-art--communaute" aria-hidden="true">
+                <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="320" height="320" fill="#171C18"/>
+                  <circle cx="160" cy="145" r="88" stroke="#FF6B42" stroke-width="3" stroke-dasharray="6 6"/>
+                  <circle cx="160" cy="145" r="56" fill="#FF6B42"/>
+                  <path d="M135 148 L153 166 L188 126" stroke="#0D100E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="48" y="274" fill="#F5F3EC" font-family="Space Mono, monospace" font-size="13">NO-DROP POLICY · 100% GRATUIT</text>
+                </svg>
+              </div>
+              <div class="look-overlay">
+                <span class="tag tag-volt">ESPRIT CLUB</span>
+                <h2 class="look-title">Zéro chrono, 100 % collectif</h2>
+                <p class="look-meta">2 groupes d’allure + 1 serre-file</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bandeau défilant éditorial (pause au survol / respect reduced-motion) -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker-track">
+        <span>MÉDAILLE RUN CLUB LILLE</span>
+        <span>✦</span>
+        <span>SORTIES ROUTE EN VILLE</span>
+        <span>✦</span>
+        <span>ÉCHAPPÉES TRAIL WEEK-END</span>
+        <span>✦</span>
+        <span>ZÉRO PRESSION DE CHRONO</span>
+        <span>✦</span>
+        <span>MÉDAILLE RUN CLUB LILLE</span>
+        <span>✦</span>
+        <span>SORTIES ROUTE EN VILLE</span>
+        <span>✦</span>
+        <span>ÉCHAPPÉES TRAIL WEEK-END</span>
+        <span>✦</span>
+        <span>ZÉRO PRESSION DE CHRONO</span>
+        <span>✦</span>
+      </div>
+    </div>
+
+    <!-- SECTION 2 : CALENDRIER -->
+    <section id="calendrier" class="section-light">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-light">02 · CALENDRIER DES SORTIES</span>
+            <h2 class="section-title">Choisis ta prochaine sortie à Lille</h2>
+          </div>
+          <p class="section-desc">
+            Inscription libre et gratuite en un clic. Tu arrives 10 minutes avant le départ, on s’occupe du tracé et du rythme.
+          </p>
+        </div>
+
+        <!-- Filtres interactifs -->
+        <div class="calendar-controls" role="region" aria-label="Filtrer les sorties">
+          <div class="filter-group" role="group" aria-label="Filtrer par terrain">
+            <button type="button" class="filter-btn is-active" data-filter-type="all" aria-pressed="true">
+              Toutes les sorties
+            </button>
+            <button type="button" class="filter-btn" data-filter-type="route" aria-pressed="false">
+              Route (Soir &amp; Ville)
+            </button>
+            <button type="button" class="filter-btn" data-filter-type="trail" aria-pressed="false">
+              Trail (Week-end)
+            </button>
+          </div>
+
+          <div class="filter-select-wrap">
+            <label for="pace-filter" class="filter-label">Allure :</label>
+            <select id="pace-filter" class="filter-select">
+              <option value="all">Tous niveaux</option>
+              <option value="chill">Chill (6'15 – 7'00/km)</option>
+              <option value="intermediaire">Intermédiaire (5'15 – 6'00/km)</option>
+              <option value="tempo">Tempo (4'45 – 5'15/km)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grille des sorties -->
+        <div class="runs-grid" id="runs-grid" aria-live="polite">
+          <!-- Injecté et enrichi par script.js, avec fallback HTML lisible -->
+          <noscript>
+            <p>Active JavaScript pour filtrer le calendrier et visualiser les tracés interactifs.</p>
+          </noscript>
+        </div>
+
+        <!-- État vide si aucun résultat -->
+        <div class="empty-state" id="runs-empty" hidden>
+          <p>Aucune sortie ne correspond à ces filtres pour l’instant.</p>
+          <button type="button" class="btn btn-dark" id="reset-filters-btn">Réinitialiser les filtres</button>
+        </div>
+
+        <!-- Règle No-Drop -->
+        <aside class="nodrop-banner" aria-label="Engagement collectif Médaille">
+          <div class="nodrop-badge" aria-hidden="true">NO DROP</div>
+          <div class="nodrop-text">
+            <h3>La règle d’or Médaille : on part ensemble, on rentre ensemble.</h3>
+            <p>
+              Chaque sortie compte un·e meneur·se d’allure et un·e serre-file. Si c’est ta toute première sortie
+              ou que tu reprends la course à pied, choisis les créneaux <strong>Chill</strong> — tu seras accueilli·e à bras ouverts.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 3 : À PROPOS -->
+    <section id="a-propos" class="section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-dark">03 · À PROPOS DU CLUB</span>
+            <h2 class="section-title">Né à Lille pour transformer le footing solo en rendez-vous attendu.</h2>
+          </div>
+          <p class="section-desc">
+            Que tu coures 5 km le dimanche pour décompresser ou que tu prépares ton prochain trail dans les Flandres, tu as ta place dans le peloton.
+          </p>
+        </div>
+
+        <!-- Dualité Route / Trail -->
+        <div class="pillars-grid">
+          <article class="pillar-card pillar-card--route">
+            <div class="pillar-top">
+              <span class="tag tag-volt">TERRAIN 01 · ROUTE</span>
+              <span class="mono-label">MARDI &amp; JEUDI · 19H</span>
+            </div>
+            <h3>La ville comme terrain de jeu</h3>
+            <p>
+              Des boucles fluides de 6 à 10 km au départ du Vieux-Lille ou de la Citadelle.
+              Parfait après le boulot pour évacuer la journée, découvrir de nouvelles rues et partager un verre ou un thé chaud en fin de séance.
+            </p>
+            <ul class="pillar-list">
+              <li>Parcours éclairés et sécurisés</li>
+              <li>Consigne sac gratuite chez nos cafés partenaires</li>
+              <li>Groupes d’allure distincts dès 6’30/km</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card pillar-card--trail">
+            <div class="pillar-top">
+              <span class="tag tag-coral">TERRAIN 02 · TRAIL</span>
+              <span class="mono-label">SAMEDI &amp; DIMANCHE · 09H</span>
+            </div>
+            <h3>Des sentiers à moins de 45 min</h3>
+            <p>
+              Pas besoin d’habiter en montagne pour aimer le dénivelé. Le week-end, on file en covoiturage vers les
+              Monts des Flandres, la forêt de Phalempin ou les terrils du bassin minier pour courir en nature.
+            </p>
+            <ul class="pillar-list">
+              <li>Covoiturage organisé depuis Lille-Flandres</li>
+              <li>Tracé GPX partagé la veille</li>
+              <li>Pause ravito &amp; boulangerie au retour</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Galerie Lookbook Communauté (Grille asymétrique éditoriale) -->
+        <div class="community-lookbook">
+          <div class="community-head">
+            <h3 class="community-title">Dans les coulisses de nos sorties</h3>
+            <span class="mono-label">GALERIE COMMUNAUTÉ · LILLE</span>
+          </div>
+
+          <div class="community-grid">
+            <figure class="comm-tile comm-tile--a" data-parallax="0.03">
+              <div class="comm-visual comm-visual--1" aria-hidden="true">
+                <svg viewBox="0 0 360 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="360" height="240" fill="#1F2521"/>
+                  <path d="M20 190 Q 95 110, 175 140 T 340 70" stroke="#D4FF2A" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="95" cy="135" r="18" stroke="#F5F3EC" stroke-width="3"/>
+                  <circle cx="245" cy="112" r="26" fill="#FF6B42" fill-opacity="0.25" stroke="#FF6B42" stroke-width="3"/>
+                  <text x="24" y="38" fill="#D4FF2A" font-family="Space Mono, monospace" font-size="12">FRONTALES &amp; DEÛLE · 19H30</text>
+                </svg>
+              </div>
+              <figcaption>
+                <strong>Jeudi soir à la Citadelle</strong> — Les lampes frontales s’allument dès l’automne sur les chemins de halage.
+              </figcaption>
+            </figure>
+
+            <figure class="comm-tile comm-tile--b" data-parallax="-0.03">
+              <div class="comm-visual comm-visual--2" aria-hidden="true">
+                <svg viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="280" height="240" fill="#D4FF2A"/>
+                  <circle cx="140" cy="110" r="54" fill="#0D100E"/>
+                  <path d="M116 112 C116 95, 164 95, 164 112 L158 138 L122 138 Z" fill="#F5F3EC"/>
+                  <path d="M162 114 C174 114, 174 128, 162 128" stroke="#F5F3EC" stroke-width="4" stroke-linecap="round"/>
+                  <text x="24" y="212" fill="#0D100E" font-family="Space Mono, monospace" font-weight="700" font-size="12">CAFÉ POST-RUN · WAZEMMES</text>
+                </svg>
+              </div>
+              <figcaption>
+                <strong>Après-run sacré</strong> — Espresso, brioche et débrief des prochains parcours.
+              </figcaption>
+            </figure>
+
+            <figure class="comm-tile comm-tile--c" data-parallax="0.04">
+              <div class="comm-visual comm-visual--3" aria-hidden="true">
+                <svg viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="art-svg">
+                  <rect width="280" height="240" fill="#FF6B42"/>
+                  <path d="M0 175 L75 110 L145 150 L215 80 L280 130 L280 240 L0 240 Z" fill="#0D100E"/>
+                  <circle cx="215" cy="80" r="8" fill="#D4FF2A"/>
+                  <text x="22" y="38" fill="#0D100E" font-family="Space Mono, monospace" font-weight="700" font-size="12">TERRILS +440M D+</text>
+                </svg>
+              </div>
+              <figcaption>
+                <strong>Sortie longue du dimanche</strong> — Grimpette collective sur les terrils jumeaux.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Mot du fondateur (Peter) -->
+        <div class="founder-card">
+          <div class="founder-avatar" aria-hidden="true">
+            <span>PL</span>
+          </div>
+          <div class="founder-body">
+            <span class="mono-label">À L’INITIATIVE DU CLUB</span>
+            <h3>Salut, moi c’est Peter — UX designer &amp; coureur lillois.</h3>
+            <p>
+              J’ai lancé <strong>Médaille</strong> avec une idée simple : créer à Lille un rendez-vous de course à pied
+              aussi soigné dans ses tracés que chaleureux dans son accueil. Que tu viennes pour boucler tes 5 premiers
+              kilomètres ou pour avaler du dénivelé en vue d’un trail, tu es au bon endroit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 : CONTACT -->
+    <section id="contact" class="section-light section-contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="eyebrow eyebrow-light">04 · CONTACT &amp; COMMUNAUTÉ</span>
+            <h2 class="section-title">Une question, une idée de tracé ou envie de tester ?</h2>
+            <p class="section-desc">
+              Écris-nous avant ta première sortie si tu hésites sur le groupe d’allure, ou propose un parcours route/trail que tu aimes autour de Lille.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-item">
+                <span class="channel-label">Point de RDV principal (Route)</span>
+                <p class="channel-value">Esplanade du Champ de Mars, face à la Citadelle — Lille</p>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Email direct</span>
+                <p class="channel-value">
+                  <a href="mailto:peter.levan@ux-republic.com" class="inline-link">peter.levan@ux-republic.com</a>
+                </p>
+              </div>
+              <div class="channel-item">
+                <span class="channel-label">Communauté &amp; traces GPX</span>
+                <div class="social-pills">
+                  <a href="#calendrier" class="social-pill">Club Strava · Médaille Lille</a>
+                  <a href="#calendrier" class="social-pill">Instagram @medaille.runclub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <label for="contact-name" class="form-label">Ton prénom <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Ex. Camille"
+                  required
+                  autocomplete="given-name"
+                >
+              </div>
+
+              <div class="form-row">
+                <label for="contact-email" class="form-label">Ton email <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="camille@exemple.fr"
+                  required
+                  autocomplete="email"
+                >
+              </div>
+
+              <div class="form-row">
+                <label for="contact-interest" class="form-label">Ce qui t’amène</label>
+                <select id="contact-interest" name="interest" class="form-input">
+                  <option value="premiere-sortie">Rejoindre ma première sortie (Route ou Trail)</option>
+                  <option value="proposer-trace">Proposer un nouveau tracé à Lille / Flandres</option>
+                  <option value="covoit">Organiser un covoiturage trail</option>
+                  <option value="autre">Juste dire bonjour</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="contact-message" class="form-label">Ton message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  class="form-input"
+                  placeholder="Dis-nous à quelle allure tu te sens bien ou pose ta question..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-fluo btn-lg btn-block">
+                <span>Envoyer mon message</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <div>
+            <strong>Médaille — Run Club Lille</strong>
+            <p>Sorties collectives route &amp; trail · Pas besoin de podium pour prendre le départ.</p>
+          </div>
+        </div>
+
+        <nav aria-label="Navigation pied de page">
+          <ul class="footer-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#calendrier">Calendrier</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">MÉDAILLE</div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Médaille Run Club Lille — Conçu avec soin (contrastes WCAG AA).</p>
+        <a href="#top" class="back-to-top">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modale de détail du tracé (Map du parcours + Inscription) -->
+  <div class="modal-backdrop" id="run-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fermer les détails de la sortie">
+        <span aria-hidden="true">✕</span>
+      </button>
+
+      <div class="modal-meta" id="modal-meta"></div>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-rdv" id="modal-rdv"></p>
+
+      <div class="modal-map-box">
+        <div class="modal-map-head">
+          <span class="mono-label">APERÇU DU PARCOURS</span>
+          <span class="mono-label" id="modal-stats"></span>
+        </div>
+        <div id="modal-map-svg" class="modal-map-svg"></div>
+      </div>
+
+      <p class="modal-desc" id="modal-desc"></p>
+
+      <div class="modal-tips" id="modal-tips"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-fluo btn-lg" id="modal-rsvp-btn"></button>
+        <button type="button" class="btn btn-ghost-dark btn-lg" id="modal-close-secondary">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
