@@ -529,17 +529,6 @@ a {
   gap: 0.9rem;
 }
 
-.hero-reassurance {
-  width: 100%;
-  margin: 0.25rem 0 0;
-  font-size: 0.92rem;
-  color: var(--ink-light-muted);
-}
-
-.hero-reassurance strong {
-  color: var(--volt);
-}
-
 .hero-emblem {
   position: relative;
   display: grid;
@@ -621,13 +610,13 @@ a {
    Sections Alternées (Light / Dark)
    ========================================================================== */
 .section-light {
-  padding: 5rem 0;
+  padding: 4rem 0;
   background: var(--bg-light);
   color: var(--ink-dark);
 }
 
 .section-dark {
-  padding: 5rem 0;
+  padding: 4rem 0;
   background: var(--bg-dark);
   color: var(--ink-light);
 }
@@ -881,42 +870,27 @@ a {
   border-radius: var(--radius-md);
 }
 
-.nodrop-banner {
+.nodrop-callout {
   display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
   margin-top: 2.25rem;
-  padding: 1.5rem;
+  padding: 1.1rem 1.5rem;
   background: var(--bg-dark);
   color: var(--ink-light);
-  border-radius: var(--radius-md);
-  border: 2px solid var(--ink-dark);
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--ink-dark);
+  text-align: center;
 }
 
-.nodrop-badge {
-  align-self: flex-start;
-  padding: 0.45rem 0.85rem;
-  border-radius: var(--radius-sm);
-  background: var(--volt);
-  color: var(--ink-dark);
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 0.85rem;
-}
-
-.nodrop-text h3 {
-  margin: 0 0 0.35rem;
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-}
-
-.nodrop-text p {
+.nodrop-callout p {
   margin: 0;
-  color: var(--ink-light-muted);
-}
-
-.nodrop-text strong {
-  color: var(--volt);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  letter-spacing: -0.01em;
 }
 
 /* ==========================================================================
@@ -926,7 +900,7 @@ a {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.25rem;
-  margin-bottom: 3.5rem;
+  margin-bottom: 2.5rem;
 }
 
 .pillar-card {
@@ -970,7 +944,7 @@ a {
 
 /* Community Lookbook */
 .community-lookbook {
-  margin-bottom: 3rem;
+  margin-bottom: 0;
 }
 
 .community-head {
@@ -1017,47 +991,6 @@ a {
 
 .comm-tile figcaption strong {
   color: var(--ink-light);
-}
-
-/* Founder Card */
-.founder-card {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  padding: 1.75rem;
-  border-radius: var(--radius-lg);
-  background: var(--surface-dark-2);
-  border: 1px solid var(--border-dark);
-}
-
-.founder-avatar {
-  display: grid;
-  place-items: center;
-  width: 68px;
-  height: 68px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: var(--volt);
-  color: var(--ink-dark);
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.4rem;
-}
-
-.founder-body .mono-label {
-  color: var(--volt);
-}
-
-.founder-body h3 {
-  margin: 0.35rem 0 0.5rem;
-  font-family: var(--font-display);
-  font-size: 1.4rem;
-}
-
-.founder-body p {
-  margin: 0;
-  color: var(--ink-light-muted);
-  max-width: 65ch;
 }
 
 /* ==========================================================================
@@ -1404,22 +1337,12 @@ a {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .nodrop-banner {
-    flex-direction: row;
-    align-items: center;
-  }
-
   .pillars-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .community-grid {
     grid-template-columns: 1.35fr 1fr 1fr;
-  }
-
-  .founder-card {
-    flex-direction: row;
-    align-items: center;
   }
 
   .contact-layout {

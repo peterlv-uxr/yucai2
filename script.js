@@ -18,8 +18,8 @@
       elevation: "D+ 25 m",
       joinedCount: 18,
       description:
-        "Une boucle roulante et ultra conviviale le long de la Deûle puis autour des remparts de la Citadelle. Idéale après le travail avec deux groupes d'allure.",
-      tips: "Prends une petite frontale ou un gilet lumineux pour les portions boisées du parc.",
+        "Boucle roulante le long de la Deûle et des remparts de la Citadelle. Deux groupes d'allure.",
+      tips: "Frontale conseillée pour les portions boisées.",
       pathD: "M 20 75 C 55 25, 110 25, 145 60 C 175 90, 225 85, 255 45 C 275 20, 290 60, 260 88 C 200 110, 80 105, 20 75 Z",
       startPoint: [20, 75],
       turnPoint: [255, 45]
@@ -37,8 +37,8 @@
       elevation: "D+ 380 m",
       joinedCount: 14,
       description:
-        "Nos sentiers favoris dans les Monts des Flandres : chemins creux, belles bosses pour jouer avec le cardio et vue panoramique avant le fromage/café au sommet.",
-      tips: "Chaussures de trail conseillées (terrain gras en décembre) + coupe-vent léger.",
+        "Chemins creux dans les Monts des Flandres et café au sommet.",
+      tips: "Chaussures de trail + coupe-vent léger.",
       pathD: "M 18 92 L 62 72 L 95 82 L 138 35 L 185 64 L 230 22 L 282 54 L 250 96 Z",
       startPoint: [18, 92],
       turnPoint: [230, 22]
@@ -56,8 +56,8 @@
       elevation: "D+ 20 m",
       joinedCount: 24,
       description:
-        "Le rendez-vous parfait pour découvrir Médaille : allure conversationnelle (6'30–7'00/km), zéro pression, passage par les ruelles pavées et boisson chaude à l'arrivée.",
-      tips: "Zéro matériel spécifique requis. Sacs déposables au café partenaire dès 18h45.",
+        "Allure conversationnelle (6'30–7'00/km) dans le Vieux-Lille, boisson chaude à l'arrivée.",
+      tips: "Consigne sac au café partenaire dès 18h45.",
       pathD: "M 35 65 Q 85 20, 145 55 T 255 45 Q 280 75, 220 92 Q 125 102, 35 65 Z",
       startPoint: [35, 65],
       turnPoint: [255, 45]
@@ -75,8 +75,8 @@
       elevation: "D+ 440 m",
       joinedCount: 11,
       description:
-        "Une sortie nature atypique sur les terrils jumeaux classés UNESCO : montées franches, descentes joueuses en schiste et vue à 360° sur toute la plaine.",
-      tips: "Gourde de 500 ml recommandée et bonnes semelles accrocheuses.",
+        "Montées franches et descentes en schiste sur les terrils jumeaux.",
+      tips: "Gourde 500 ml et bonnes semelles accrocheuses.",
       pathD: "M 16 98 L 70 92 L 112 24 L 154 88 L 198 18 L 246 84 L 286 92",
       startPoint: [16, 98],
       turnPoint: [198, 18]
@@ -94,8 +94,8 @@
       elevation: "D+ 30 m",
       joinedCount: 16,
       description:
-        "Un parcours urbain dynamique entre parcs, boulevards et grandes allées pour relancer la foulée avant le réveillon. Deux sous-groupes d'allure.",
-      tips: "Tenue visible de nuit et hydratation légère après la séance.",
+        "Parcours urbain dynamique entre parcs et grands boulevards.",
+      tips: "Tenue visible de nuit recommandée.",
       pathD: "M 28 85 C 45 30, 115 18, 155 48 C 195 78, 250 25, 278 58 C 292 88, 210 105, 130 92 Z",
       startPoint: [28, 85],
       turnPoint: [278, 58]
@@ -113,8 +113,8 @@
       elevation: "D+ 110 m",
       joinedCount: 19,
       description:
-        "La porte d'entrée idéale vers le trail : sous-bois larges, faux-plats doux et zéro technicité piègeuse. Parfait pour tester ses nouvelles baskets.",
-      tips: "Accessible en TER directement depuis Lille-Flandres.",
+        "Sous-bois larges et faux-plats doux, idéal pour débuter le trail.",
+      tips: "Accessible en TER depuis Lille-Flandres.",
       pathD: "M 24 64 C 70 22, 128 88, 180 40 C 228 16, 272 52, 266 84 C 220 106, 86 98, 24 64 Z",
       startPoint: [24, 64],
       turnPoint: [180, 40]
